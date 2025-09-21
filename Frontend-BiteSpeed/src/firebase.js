@@ -2,7 +2,7 @@ import { initializeApp } from 'firebase/app';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCKKZkhEHIdPoCyY5SLBWoCjdkJeEgivXA",
+  // apiKey: "AIzaSyCKKZkhEHIdPoCyY5SLBWoCjdkJeEgivXA",
   authDomain: "food-cfc21.firebaseapp.com",
   projectId: "food-cfc21",
   storageBucket: "food-cfc21.firebasestorage.app",
