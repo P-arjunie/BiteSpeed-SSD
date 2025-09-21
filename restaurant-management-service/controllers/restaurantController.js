@@ -171,7 +171,7 @@ const fetch = require("node-fetch"); // Use node-fetch if not using native fetch
 
 
 const getCoordinatesFromAddress = async (address) => {
-    const apiKey = 'AIzaSyBoJXxxWOMKdexaiud8ImxzzkaHtEIYtds'; // Replace with your Google Maps API key
+    const apiKey = ''; // Replace with your Google Maps API key
     const geocodeUrl = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(address)}&key=${apiKey}`;
 
     try {
